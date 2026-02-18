@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Interviewer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>AI Virtual Interviewer</h1>
+
+    <div id="questionBox">
+        <p id="question">Click Start to begin your interview.</p>
+        <div id="controls">
+            <button id="startBtn" onclick="startInterview()">Start Interview</button>
+            <button id="prevBtn" onclick="prevQuestion()" disabled>Previous</button>
+            <button id="nextBtn" onclick="nextQuestion()" disabled>Next</button>
+        </div>
+    </div>
+
+    <div id="answerBox">
+        <textarea id="answer" placeholder="Type your answer here..." rows="6"></textarea>
+        <div id="answerControls">
+            <button id="submitBtn" onclick="submitAnswer()" disabled>Submit Answer</button>
+            <button id="hintBtn" onclick="showHint()" disabled>Hint</button>
+            <button id="speakBtn" onclick="speakQuestion()" disabled>Read Question</button>
+            <span id="timer">--</span>
+        </div>
+        <p id="feedback"></p>
+    </div>
+
+    <div id="progressWrapper">
+        <div id="progressBar"><div id="progressFill"></div></div>
+        <div id="savedAnswers"></div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

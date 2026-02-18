@@ -1,0 +1,54 @@
+body {
+    font-family: Arial;
+    text-align: center;
+    margin-top: 100px;
+}
+
+#questionBox {
+    margin: 20px;
+    padding: 20px;
+    border: 1px solid black;
+}
+#answerBox {
+    margin: 20px;
+    padding: 20px;
+    border: 1px solid black;
+}
+
+#controls button, #answerControls button {
+    margin: 6px;
+    padding: 8px 12px;
+    font-size: 14px;
+}
+
+#answer {
+    width: 80%;
+    max-width: 800px;
+    font-size: 14px;
+}
+
+#progressWrapper { 
+    margin-top: 16px;
+}
+
+#progressBar {
+    width: 80%;
+    max-width: 800px;
+    height: 14px;
+    background: #eee;
+    margin: 0 auto;
+    border-radius: 7px;
+    overflow: hidden;
+}
+
+#progressFill {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg,#4caf50,#8bc34a);
+}
+
+#timer { font-weight: bold; margin-left: 10px; }
+
+#savedAnswers { margin-top: 12px; font-size: 14px; text-align: left; width: 80%; max-width: 800px; margin-left: auto; margin-right: auto; }
+
+#feedback { font-weight: bold; margin-top: 8px; }
